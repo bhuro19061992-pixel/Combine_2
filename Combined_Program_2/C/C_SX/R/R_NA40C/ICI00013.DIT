@@ -1,0 +1,21 @@
+(*
+T: FUNCTION MOVE
+FW: YES	RETURN_STRING
+CI#: 13
+QSL: 0
+QVE: 2
+QPar: 2
+QFBI: 0
+*)
+
+IN	1	VAR_INPUT	@TYP:24	
+	
+
+;
+PFW:
+
+MOVE	2	VAR_OUTPUT	@TYP:24	
+	
+
+;
+PFW: CF#1

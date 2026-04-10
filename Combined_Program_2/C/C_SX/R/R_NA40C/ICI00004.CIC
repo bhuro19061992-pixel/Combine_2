@@ -1,0 +1,14 @@
+(*
+T: FUNCTION GT
+FW: YES
+CI#: 4
+QSL: 0
+QJM: 1
+QJ: 1
+QR: 0
+*)
+		LD	@FUV 1
+		GT	@FUV 2
+		JMPCN	@LBL END
+	@LBL END		
+		ST	@FUV 3

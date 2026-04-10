@@ -1,0 +1,20 @@
+(*
+T: FUNCTION SEL_DWORD
+FW: YES
+CI#: 23
+QSL: 0
+QJM: 1
+QJ: 1
+QR: 0
+*)
+		@PSEUDO	SFC,11
+		LD	@FUV 1
+		JMPC	@LBL 1
+		LD	@FUV 2
+		ST	@FUV 4
+		JMP	@LBL 2
+	@LBL 1
+		LD	@FUV 3
+		ST	@FUV 4
+	@LBL 2
+		@PSEUDO	SFC,32779

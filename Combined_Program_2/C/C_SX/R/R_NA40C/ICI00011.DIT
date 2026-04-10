@@ -1,0 +1,76 @@
+(*
+T: FUNCTION_BLOCK ICON
+FW: NO
+CI#: 11
+QSL: 11
+QVE: 11
+QVPC: 11
+QPar: 9
+QFBI: 0
+*)
+@V 1 6 0
+PPR	1	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 7 0
+NO_OF_REV	2	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 12 0
+CALIB_PLS_R	3	VAR	@TYP:10
+		     
+
+;
+
+@V 1 17 0
+CALIB_LEN	4	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 18 0
+SET_LEN	5	VAR_INPUT	@TYP:10
+		     
+
+;
+
+@V 1 23 0
+CUR_MM	6	VAR_OUTPUT	@TYP:10
+		     
+
+;
+
+@V 1 24 0
+CALIB_PLS	7	VAR_OUTPUT	@TYP:19
+		     
+
+;
+
+@V 1 25 0
+SET_PLS	8	VAR_OUTPUT	@TYP:19
+		     
+
+;
+
+@V 1 30 0
+PLS_PER_MM	9	VAR	@TYP:10
+		     
+
+;
+
+@V 1 35 0
+CUR_PLS	10	VAR_INPUT	@TYP:4
+		     
+
+;
+
+@V 1 40 0
+SET_PLS_REAL	11	VAR_OUTPUT	@TYP:10
+		     
+
+;
+

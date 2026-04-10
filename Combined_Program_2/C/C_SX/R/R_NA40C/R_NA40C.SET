@@ -1,0 +1,11 @@
+RESOURCE
+	COMPORT: V24 4 38400 8 1 2 3000
+END_RESOURCE
+[SCG]
+CreateVariableMap=0
+MaxInstanceDataSize=256
+PouSize=16384
+CompiledExpertVersion=3.7.0.15
+[ONL]
+DATASIZE=492
+MMUSED=1

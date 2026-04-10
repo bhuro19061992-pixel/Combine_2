@@ -1,0 +1,69 @@
+(*
+T: FUNCTION_BLOCK TON
+FW: YES	TEMPLATE	11	TIMER
+CI#: 10
+QSL: 0
+QVE: 10
+QPar: 4
+QFBI: 0
+*)
+
+IN	1	VAR_INPUT	@TYP:1
+	
+
+;
+
+
+dummy1	2	VAR	@TYP:1
+	
+
+;
+
+
+dummy2	3	VAR	@TYP:1
+	
+
+;
+
+
+dummy3	4	VAR	@TYP:1
+	
+
+;
+
+
+Q	5	VAR_OUTPUT	@TYP:1
+	
+
+;
+
+
+dummy4	6	VAR	@TYP:1
+	
+
+;
+
+
+M	7	VAR	@TYP:1
+	
+
+;
+
+
+PT	8	VAR_INPUT	@TYP:12
+	
+
+;
+
+
+ET	9	VAR_OUTPUT	@TYP:12
+	
+
+;
+
+
+fr	10	VAR	@TYP:12
+	
+
+;
+

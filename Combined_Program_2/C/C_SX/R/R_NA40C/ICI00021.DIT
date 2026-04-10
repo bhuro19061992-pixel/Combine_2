@@ -1,0 +1,46 @@
+(*
+T: FUNCTION_BLOCK ZONE_CHK
+FW: NO
+CI#: 21
+QSL: 6
+QVE: 6
+QVPC: 6
+QPar: 6
+QFBI: 0
+*)
+@V 1 6 0
+HIGH	1	VAR_OUTPUT	@TYP:3
+		     
+
+;
+
+@V 1 7 0
+LOW	2	VAR_OUTPUT	@TYP:3
+		     
+
+;
+
+@V 1 8 0
+OK	3	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 13 0
+PV	4	VAR_INPUT	@TYP:3
+		     
+
+;
+
+@V 1 14 0
+SET	5	VAR_INPUT	@TYP:3
+		     
+
+;
+
+@V 1 15 0
+TOL	6	VAR_INPUT	@TYP:3
+		     
+
+;
+

@@ -1,0 +1,12 @@
+(*
+T: FUNCTION INT_TO_REAL
+FW: YES
+CI#: 35
+QSL: 0
+QJM: 0
+QJ: 0
+QR: 0
+*)
+		LD	@FUV 1
+		@TO_REAL	WI
+		ST	@FUV 2

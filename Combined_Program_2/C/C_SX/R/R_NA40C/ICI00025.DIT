@@ -1,0 +1,58 @@
+(*
+T: FUNCTION_BLOCK SEC_TO_HMS
+FW: NO
+CI#: 25
+QSL: 8
+QVE: 8
+QVPC: 8
+QPar: 5
+QFBI: 1
+*)
+@V 1 6 0
+R_TRIG_1	1	VAR	@FB:20
+		     
+
+;
+
+@V 1 11 0
+IN_SEC	2	VAR RETAIN	@TYP:8
+		     
+
+;
+
+@V 1 16 0
+HOUR	3	VAR_OUTPUT	@TYP:8
+		     
+
+;
+
+@V 1 17 0
+MINUTE	4	VAR_OUTPUT	@TYP:8
+		     
+
+;
+
+@V 1 18 0
+SECOND	5	VAR_OUTPUT	@TYP:8
+		     
+
+;
+
+@V 1 23 0
+EN	6	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 24 0
+CLR	7	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 29 0
+PLS_1_SEC	8	VAR_EXTERNAL	@TYP:1
+@RV 1		     
+
+;
+

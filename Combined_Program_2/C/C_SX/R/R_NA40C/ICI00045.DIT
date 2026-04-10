@@ -1,0 +1,116 @@
+(*
+T: FUNCTION_BLOCK PLS_W_CNT
+FW: YES	TEMPLATE	120	OTHER
+CI#: 45
+QSL: 0
+QVE: 18
+QPar: 5
+QFBI: 0
+*)
+
+REQ	1	VAR_INPUT	@TYP:1
+
+
+;
+
+
+dummy1	2	VAR	@TYP:1
+	
+
+;
+
+
+dummy2	3	VAR	@TYP:1
+	
+
+;
+
+
+dummy3	4	VAR	@TYP:1
+	
+
+;
+
+
+DONE	5	VAR_OUTPUT	@TYP:1
+	
+
+;
+
+
+ERROR	6	VAR_OUTPUT	@TYP:1
+	
+
+;
+
+
+M	7	VAR	@TYP:1
+	
+
+;
+
+
+dummy7	8	VAR	@TYP:1
+	
+
+;
+
+
+dummy8	9	VAR	@TYP:1
+	
+
+;
+
+
+dummy9	10	VAR	@TYP:1
+	
+
+;
+
+
+dummy10	11	VAR	@TYP:1
+	
+
+;
+
+
+dummy11	12	VAR	@TYP:1
+	
+
+;
+
+
+dummy12	13	VAR	@TYP:1
+	
+
+;
+
+
+dummy13	14	VAR	@TYP:1
+	
+
+;
+
+
+dummy14	15	VAR	@TYP:1
+	
+
+;
+
+
+dummy15	16	VAR	@TYP:1
+	
+
+;
+
+
+PLS_POS	17	VAR_INPUT	@TYP:7
+	
+
+;
+
+
+DATA	18	VAR_INPUT	@TYP:4
+	
+
+;

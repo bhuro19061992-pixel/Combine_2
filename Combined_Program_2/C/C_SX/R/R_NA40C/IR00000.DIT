@@ -1,0 +1,40 @@
+(*
+T: RESOURCE R_NA40C
+FW: NO
+CI#: 0
+QSL: 5
+QVE: 5
+QVPC: 5
+QPar: 0
+QFBI: 0
+*)
+@V 1 6 0
+PLS_1_SEC	1	VAR_GLOBAL	@TYP:1
+%MX 1.61451.2		     
+
+;
+
+@V 1 7 0
+ST_BTN	2	VAR_GLOBAL	@TYP:1
+		     
+
+;
+
+@V 1 8 0
+OUT_1	3	VAR_GLOBAL	@TYP:1
+		     
+
+;
+
+@V 1 9 0
+OUT_2	4	VAR_GLOBAL	@TYP:1
+		     
+
+;
+
+@V 1 10 0
+buton	5	VAR_GLOBAL	@TYP:1
+		     
+
+;
+

@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<BackGroundSettings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Expert_PID>2540</Expert_PID>
+  <Expert_ProjectPath>C:\Users\Admin\Desktop\Combine_2\Combined_Program_2.mwt</Expert_ProjectPath>
+  <SxSimulator_ProjectPath>C:\Users\Admin\Desktop\Combine_2\Combined_Program_2\_TD_\SxSimulator</SxSimulator_ProjectPath>
+  <IsNeedToCreateSxSimulatorProject>true</IsNeedToCreateSxSimulatorProject>
+  <NetSetList>
+    <NetworkSettings>
+      <IpAddress>169.254.193.107</IpAddress>
+      <PortNo>10256</PortNo>
+      <ConfigName>C_SX</ConfigName>
+    </NetworkSettings>
+  </NetSetList>
+</BackGroundSettings>

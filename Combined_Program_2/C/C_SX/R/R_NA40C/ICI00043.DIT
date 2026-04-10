@@ -1,0 +1,150 @@
+(*
+T: FUNCTION_BLOCK PLS_POS
+FW: YES	TEMPLATE	115	OTHER
+CI#: 43
+QSL: 0
+QVE: 23
+QPar: 9
+QFBI: 0
+*)
+
+EN	1	VAR_INPUT	@TYP:1
+
+
+;
+
+
+PAUSE	2	VAR_INPUT	@TYP:1
+	
+
+;
+
+
+dummy2	3	VAR	@TYP:1
+	
+
+;
+
+
+dummy3	4	VAR	@TYP:1
+	
+
+;
+
+
+dummy4	5	VAR	@TYP:1
+	
+
+;
+
+
+dummy5	6	VAR	@TYP:1
+	
+
+;
+
+
+dummy6	7	VAR	@TYP:1
+	
+
+;
+
+
+dummy7	8	VAR	@TYP:1
+	
+
+;
+
+
+ACT	9	VAR_OUTPUT	@TYP:1
+	
+
+;
+
+
+ERROR	10	VAR_OUTPUT	@TYP:1
+	
+
+;
+
+
+Q	11	VAR_OUTPUT	@TYP:1
+	
+
+;
+
+
+STEP_DONE	12	VAR_OUTPUT	@TYP:1
+	
+
+;
+
+
+dummy12	13	VAR	@TYP:1
+	
+
+;
+
+
+dummy13	14	VAR	@TYP:1
+	
+
+;
+
+
+dummy14	15	VAR	@TYP:1
+	
+
+;
+
+
+dummy15	16	VAR	@TYP:1
+	
+
+;
+
+
+PLS_POS	17	VAR_INPUT	@TYP:7
+	
+
+;
+
+
+PRG	18	VAR_IN_OUT	@TYP:24
+	
+
+;
+PFW: STRICT#3
+
+STATUS	19	VAR_OUTPUT	@TYP:7
+	
+
+;
+
+
+dummy16	20	VAR	@TYP:18	
+
+
+;
+
+
+dummyM6	21	VAR	@TYP:18
+	
+
+;
+
+
+dummyM7	22	VAR	@TYP:18
+	
+
+;
+
+
+dummyM8	23	VAR	@TYP:19
+	
+
+;
+
+
+
+

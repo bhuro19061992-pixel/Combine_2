@@ -1,0 +1,130 @@
+(*
+T: FUNCTION_BLOCK LCNV
+FW: NO
+CI#: 12
+QSL: 20
+QVE: 20
+QVPC: 20
+QPar: 8
+QFBI: 2
+*)
+@V 1 6 0
+Sn	1	VAR_INPUT	@TYP:3
+		     
+
+;
+
+@V 1 11 0
+Dn	2	VAR_OUTPUT	@TYP:3
+		     
+
+;
+
+@V 1 16 0
+VML	3	VAR_IN_OUT	@TYP:3
+		     
+
+;
+
+@V 1 17 0
+VMH	4	VAR_IN_OUT	@TYP:3
+		     
+
+;
+
+@V 1 22 0
+VSL	5	VAR_INPUT	@TYP:3
+		     
+
+;
+
+@V 1 23 0
+VSH	6	VAR_INPUT	@TYP:3
+		     
+
+;
+
+@V 1 28 0
+A	7	VAR	@TYP:10
+		     
+
+;
+
+@V 1 29 0
+B	8	VAR	@TYP:10
+		     
+
+;
+
+@V 1 30 0
+VSL_1	9	VAR	@TYP:10
+		     
+
+;
+
+@V 1 31 0
+VML_1	10	VAR	@TYP:10
+		     
+
+;
+
+@V 1 32 0
+VSH_1	11	VAR	@TYP:10
+		     
+
+;
+
+@V 1 33 0
+VMH_1	12	VAR	@TYP:10
+		     
+
+;
+
+@V 1 34 0
+Sn_1	13	VAR	@TYP:10
+		     
+
+;
+
+@V 1 35 0
+CALIB_VML_TRIG	14	VAR	@TYP:1
+		     
+
+;
+
+@V 1 40 0
+CALIB_VML	15	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 41 0
+CALIB_VMH	16	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 46 0
+CALIB_VMH_TRIG	17	VAR	@TYP:1
+		     
+
+;
+
+@V 1 47 0
+R_TRIG_1	18	VAR	@FB:20
+		     
+
+;
+
+@V 1 48 0
+R_TRIG_2	19	VAR	@FB:20
+		     
+
+;
+
+@V 1 49 0
+Dn_1	20	VAR	@TYP:3
+		     
+
+;
+

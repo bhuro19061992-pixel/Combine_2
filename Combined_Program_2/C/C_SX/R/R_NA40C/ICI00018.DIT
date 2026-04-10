@@ -1,0 +1,58 @@
+(*
+T: FUNCTION_BLOCK S_PARA
+FW: NO
+CI#: 18
+QSL: 8
+QVE: 8
+QVPC: 8
+QPar: 6
+QFBI: 1
+*)
+@V 1 6 0
+PSO_BUSY	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+CH_NO	2	VAR_INPUT	@TYP:7
+		     
+
+;
+
+@V 1 12 0
+PARA	3	VAR	@TYP:1024
+		     
+
+;
+
+@V 1 17 0
+MAX_HZ	4	VAR_INPUT	@TYP:19
+		     
+
+;
+
+@V 1 18 0
+ACC	5	VAR_INPUT	@TYP:19
+		     
+
+;
+
+@V 1 19 0
+DCC	6	VAR_INPUT	@TYP:19
+		     
+
+;
+
+@V 1 20 0
+PLS_1_SEC	7	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 25 0
+PLS_PARA_1	8	VAR	@FB:41
+		     
+
+;
+

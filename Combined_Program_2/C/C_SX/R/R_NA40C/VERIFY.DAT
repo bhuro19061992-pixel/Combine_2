@@ -1,0 +1,32 @@
+POU:ICON	: Contents	: identical
+POU:ICON	: Save time	: different (old file in PLC)
+POU:LCNV	: Contents	: identical
+POU:LCNV	: Save time	: different (old file in PLC)
+POU:ERROR	: Contents	: identical
+POU:ERROR	: Save time	: different (old file in PLC)
+POU:PRINT	: Contents	: identical
+POU:PRINT	: Save time	: different (old file in PLC)
+POU:MAN_FB	: Contents	: identical
+POU:MAN_FB	: Save time	: different (old file in PLC)
+POU:MC_SPD	: Contents	: identical
+POU:MC_SPD	: Save time	: different (old file in PLC)
+POU:S_PARA	: Contents	: identical
+POU:S_PARA	: Save time	: different (old file in PLC)
+POU:ZONE_CHK	: Contents	: identical
+POU:ZONE_CHK	: Save time	: different (old file in PLC)
+POU:CALC_DATA	: Contents	: identical
+POU:CALC_DATA	: Save time	: different (old file in PLC)
+POU:A_M_SERVO	: Contents	: identical
+POU:A_M_SERVO	: Save time	: different (old file in PLC)
+POU:SEC_TO_HMS	: Contents	: identical
+POU:SEC_TO_HMS	: Save time	: different (old file in PLC)
+POU:MANUAL_MODE	: Contents	: identical
+POU:MANUAL_MODE	: Save time	: different (old file in PLC)
+POU:DELAY_TIMER	: Contents	: identical
+POU:DELAY_TIMER	: Save time	: different (old file in PLC)
+POU:ON_OFF_TIMER	: Contents	: identical
+POU:ON_OFF_TIMER	: Save time	: different (old file in PLC)
+POU:LADDER	: Contents	: identical
+POU:LADDER	: Save time	: different (old file in PLC)
+Task structure(default level)	: Contents	: identical
+Task structure(default level)	: Save time	: different (old file in PLC)

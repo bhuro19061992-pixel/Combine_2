@@ -1,0 +1,12 @@
+(*
+T: FUNCTION TIME_TO_REAL
+FW: YES
+CI#: 39
+QSL: 0
+QJM: 0
+QJ: 0
+QR: 0
+*)
+		LD	@FUV 1
+		@TO_REAL	DT
+		ST	@FUV 2

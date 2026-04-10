@@ -1,0 +1,51 @@
+(*
+T: FUNCTION_BLOCK R_TRIG
+FW: YES	TEMPLATE	4	EDGE
+CI#: 20
+QSL: 0
+QVE: 7
+QPar: 2
+QFBI: 0
+*)
+
+CLK	1	VAR_INPUT	@TYP:1	
+	
+
+;
+PFW:
+
+dummy2	2	VAR	@TYP:1	
+	
+
+;
+PFW:
+
+dummy3	3	VAR	@TYP:1
+	
+
+;
+PFW:
+
+dummy4	4	VAR	@TYP:1
+	
+
+;
+PFW:
+
+Q	5	VAR_OUTPUT	@TYP:1	
+	
+
+;
+PFW:
+
+dummy6	6	VAR	@TYP:1	
+	
+
+;
+PFW:
+
+intDummy	7	VAR	@TYP:3	
+	
+
+;
+PFW:

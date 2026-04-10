@@ -1,0 +1,316 @@
+(*
+T: FUNCTION_BLOCK MANUAL_MODE
+FW: NO
+CI#: 26
+QSL: 51
+QVE: 51
+QVPC: 51
+QPar: 45
+QFBI: 3
+*)
+@V 1 6 0
+MAN_FEED_SERVO_FWD	1	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+MAN_FEED_SERVO_REV	2	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 8 0
+MAN_FORM_SERVO_UP	3	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 9 0
+MAN_FORM_SERVO_DOWN	4	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 10 0
+MAN_VAC_SERVO_UP	5	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 11 0
+MAN_VAC_SERVO_DOWN	6	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 12 0
+MAN_VACUUM_VALVE	7	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 13 0
+MAN_SEALING_VALVE	8	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 14 0
+MAN_H_PRESS_CUT	9	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 15 0
+MAN_VAC_RELEASE_VALVE	10	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 16 0
+MAN_STRAIGHT_CUTTER	11	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 17 0
+MAN_FORM_LOWER_VALVE	12	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 18 0
+MAN_FORM_ACTUATOR	13	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 19 0
+MAN_SEAL_ACTUATOR	14	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 20 0
+MAN_GAS_VALVE	15	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 21 0
+MAN_MACHINE_RUNNING	16	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 22 0
+MAN_FORM_UPPER_VALVE	17	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 23 0
+MAN_PAPER_BRAKE	18	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 24 0
+MAN_VACUUM_PUMP	19	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 25 0
+MAN_ACCESSORIES	20	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 33 0
+ALM_BIT	21	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 34 0
+MANUAL_MODE	22	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 35 0
+Y0_FEED_SERVO_FWD	23	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 36 0
+Y1_FEED_SERVO_REV	24	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 37 0
+Y2_FORM_SERVO_UP	25	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 38 0
+Y3_FORM_SERVO_DOWN	26	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 39 0
+Y4_VAC_SERVO_UP	27	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 40 0
+Y5_VAC_SERVO_DOWN	28	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 41 0
+Y6_VACUUM_VALVE	29	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 42 0
+Y7_SEALING_VALVE	30	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 43 0
+Y8_H_PRESS_CUT	31	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 44 0
+Y10_VAC_RELEASE_VALVE	32	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 45 0
+Y11_STRAIGHT_CUTTER	33	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 46 0
+Y14_FORM_LOWER_VALVE	34	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 47 0
+Y15_ACCESSORIES	35	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 48 0
+Y16_FORM_ACTUATOR	36	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 49 0
+Y17_SEAL_ACTUATOR	37	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 50 0
+Y18_GAS_VALVE	38	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 51 0
+Y19_MACHINE_RUNNING	39	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 52 0
+Y20_FORM_UPPER_VALVE	40	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 53 0
+Y21_PAPER_BRAKE	41	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 54 0
+Y22_VACUUM_PUMP	42	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 55 0
+CYLINDER	43	VAR_INPUT	@TYP:1
+		     
+
+;
+
+@V 1 56 0
+SEAL_T	44	VAR_INPUT	@TYP:12
+		     
+
+;
+
+@V 1 57 0
+GAS_T	45	VAR_INPUT	@TYP:12
+		     
+
+;
+
+@V 1 62 0
+TON_3	46	VAR	@FB:10
+		     
+
+;
+
+@V 1 70 0
+SEAL_T_UP	47	VAR	@TYP:1
+		     
+
+;
+
+@V 1 71 0
+TON_1	48	VAR	@FB:10
+		     
+
+;
+
+@V 1 72 0
+TON_2	49	VAR	@FB:10
+		     
+
+;
+
+@V 1 73 0
+GAS_T_UP	50	VAR	@TYP:1
+		     
+
+;
+
+
+MANUAL_MODE@LD0	51	VAR	@TYP:1
+		     
+
+;
+
